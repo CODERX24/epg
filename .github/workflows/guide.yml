@@ -1,9 +1,9 @@
-# Rebuilds epg.json twice a day and publishes it to the "guide" branch of this repository.
+# Rebuilds epg.json every day and publishes it to the "guide" branch of this repository.
 name: guide
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "17 6 * * *"
 permissions:
   contents: write
 jobs:
